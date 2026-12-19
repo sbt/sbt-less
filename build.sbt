@@ -1,4 +1,4 @@
-ThisBuild / scalaVersion := "2.12.21"
+ThisBuild / scalaVersion := "2.13.18"
 
 lazy val `sbt-less` = project in file(".")
 
@@ -25,7 +25,7 @@ pluginCrossBuild / sbtVersion := {
   }
 }
 
-crossScalaVersions := Seq("2.12.21", "3.9.0")
+crossScalaVersions := Seq("2.13.18", "3.9.0")
 
 scalacOptions -= "-Xfatal-warnings"
 scalacOptions += "-Werror"
